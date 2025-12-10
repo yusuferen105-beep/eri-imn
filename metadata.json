@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ErişimRota AI - TÜBİTAK",
+  "description": "TÜBİTAK kapsamında geliştirilen, yapay zeka ve açık kaynak veri tabanlı erişilebilir kentsel navigasyon araştırma projesi.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
